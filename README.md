@@ -1,6 +1,6 @@
 ﻿# Global Product Recall & Barcode Shield MCP Server (EU + US 3-in-1)
 
-[![AgentGrid Product Recall Monitor MCP connector](https://glama.ai/mcp/connectors/actor.apify.agentgrid--product-recall-barcode-mcp/product-recall-and-ean-barcode-monitor-mcp-api/badges/score.svg)](https://glama.ai/mcp/connectors/actor.apify.agentgrid--product-recall-barcode-mcp/product-recall-and-ean-barcode-monitor-mcp-api)
+[![AgentGrid Product Recall Monitor MCP connector](https://glama.ai/mcp/connectors/io.github.octaviobottari/product-recall-barcode-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.octaviobottari/product-recall-barcode-mcp)
 
 Hosted, zero-browser, read-only **Model Context Protocol (MCP)** server checking EAN-8, UPC-A, EAN-13, and GTIN-14 barcodes and inventory SKUs across **three official government safety registries simultaneously**: **EU RappelConso v2**, **US CPSC**, and **US openFDA Food Enforcement**.
 
