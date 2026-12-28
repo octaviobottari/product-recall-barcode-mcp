@@ -1,0 +1,20 @@
+﻿name: product-recall-barcode-mcp
+description: Hosted read-only MCP server checking EAN/GTIN/UPC barcodes across EU RappelConso v2, US CPSC, and US openFDA food recalls.
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    required:
+      - apifyUsername
+      - apifyToken
+    properties:
+      apifyUsername:
+        type: string
+        description: Apify Store username hosting the Actor.
+        default: "agentgrid"
+      apifyToken:
+        type: string
+        description: Your personal Apify API token for authentication.
+  url: "https://{apifyUsername}--product-recall-barcode-mcp.apify.actor/mcp"
+  headers:
+    Authorization: "Bearer {apifyToken}"

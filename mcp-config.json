@@ -1,0 +1,10 @@
+﻿{
+  "mcpServers": {
+    "product-recall-barcode": {
+      "url": "https://agentgrid--product-recall-barcode-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
