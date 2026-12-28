@@ -3,9 +3,9 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Setup Guide (1 Minute)\n1. Create a **Header Auth** credential named `Apify Bearer Auth` (`Authorization: Bearer YOUR_APIFY_TOKEN`).\n2. Replace `agentgrid` in **Call Recall Shield MCP**.\n3. Replace the sample barcode list in **Configure Barcodes** with your active SKU EAN/GTIN/UPC codes.\n4. Connect Slack (or swap for email / ERP quarantine webhook).",
-        "height": 230,
-        "width": 390
+        "content": "## Setup Guide (2 Minutes)\n1. **Create Apify credential:** Add a **Header Auth** credential in n8n named `Apify Bearer Auth` with header name `Authorization` and value `Bearer YOUR_APIFY_TOKEN` from your Apify Console.\n2. **Keep the hosted endpoint:** Leave the preconfigured URL in **Call Recall Shield MCP** pointing at the live zero-browser MCP endpoint over Streamable HTTP.\n3. **Add your SKUs:** Replace the sample barcode list inside **Configure Barcodes** with your active EAN-8, UPC-A, EAN-13, or GTIN-14 catalog codes (up to 25 codes per batch request).\n4. **Connect notifications:** Authenticate Slack and choose your warehouse, QA, or compliance channel, or swap the Slack node for email, Jira, or an ERP quarantine webhook.\n5. **Verify output:** Run one manual execution before activating the schedule to confirm matched and unmatched SKUs are parsed cleanly.",
+        "height": 300,
+        "width": 380
       },
       "name": "Sticky Note - Setup",
       "type": "n8n-nodes-base.stickyNote",
@@ -17,9 +17,9 @@
     },
     {
       "parameters": {
-        "content": "## 3-in-1 Recall Shield\nChecks up to 25 barcodes simultaneously against **EU RappelConso v2**, **US CPSC**, and **US openFDA** and alerts your ops team **only when a recall is matched**.\n\n**Cost:** ~$0.004 per batch check (up to 25 barcodes).",
-        "height": 180,
-        "width": 360
+        "content": "## 3-in-1 Consumer Recall Shield\nAudits retail and e-commerce product catalogs automatically against **three official government safety registries simultaneously**: **EU RappelConso v2**, **US CPSC**, and **US openFDA Food Enforcement**.\n\n### How Decisions Are Routed\n- Normalizes EAN, UPC, and GTIN barcodes and queries all three registries in a single stateless MCP call.\n- Classifies severity and captures recall reason, affected lot details, and recommended consumer or retailer actions.\n- Uses an IF node to notify your operations team **only when an active recall match is detected**, preventing alert fatigue on clean inventories.\n\n### Scaling & Cost\nFor catalogs above 25 SKUs, split rows into batches of 25 before the MCP node. Invalid barcodes and upstream errors cost $0; batch checks cost approximately $0.004 per batch.",
+        "height": 340,
+        "width": 420
       },
       "name": "Sticky Note - Logic",
       "type": "n8n-nodes-base.stickyNote",
